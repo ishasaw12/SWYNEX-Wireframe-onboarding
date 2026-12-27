@@ -1,4 +1,0 @@
-test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,"Flow goes consent, input, review, done","S1, S2, S5 and S6 show steps 1 to 4 (paper walkthrough)",PASS,"S1.jpg S2.jpg S5.jpg S6.jpg"
-T02,Missing or empty input,"Error message next to each empty field and user stays on step 2","S3 shows both error messages and Step 2 of 4",PASS,S3.jpg
-T03,Constraint violation,"Card-like number is rejected with a clear message","S4 shows dummy X number with warning and Step 2 of 4",PASS,S4.jpg
